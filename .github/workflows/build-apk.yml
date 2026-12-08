@@ -1,0 +1,51 @@
+name: Build Miku Bot Launcher APK
+
+on:
+  push:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      # Jawab semua lisensi dengan "y" lalu pasang platform + NDK yang dipakai Termux.
+      - name: Install Android SDK components
+        shell: bash
+        run: |
+          set +o pipefail
+          SDKM="$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager"
+          [ -x "$SDKM" ] || SDKM="$(command -v sdkmanager)"
+          yes | "$SDKM" --licenses > /dev/null
+          yes | "$SDKM" --install "platforms;android-36" "build-tools;36.0.0" "ndk;29.0.14206865" > /dev/null
+          ls "$ANDROID_HOME/ndk"
+
+      - name: Build debug APK
+        env:
+          TERMUX_PACKAGE_VARIANT: apt-android-7
+        run: |
+          chmod +x gradlew
+          ./gradlew assembleDebug --stacktrace
+
+      - name: Upload build reports (saat gagal)
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: build-reports
+          path: |
+            app/build/reports
+            app/build/outputs/logs
+          if-no-files-found: ignore
+
+      - name: Upload APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: MikuBotLauncher-apk
+          path: app/build/outputs/apk/debug/*.apk

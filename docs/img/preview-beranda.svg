@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="700" viewBox="0 0 360 700" role="img" aria-label="Layar Beranda">
+<rect width="360" height="700" rx="34" fill="#3B8FE8"/>
+<text x="24" y="52" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#14263F">Miku Bot Launcher</text>
+<rect x="16" y="76" width="328" height="230" rx="22" fill="#fff" fill-opacity=".28" stroke="#fff" stroke-opacity=".75"/><circle cx="40" cy="104" r="6" fill="#2FBF71"/>
+<text x="56" y="112" font-family="Arial,sans-serif" fill="#14263F" font-size="20" font-weight="700">MIKU-BOT</text><text x="56" y="132" font-family="Arial,sans-serif" fill="#14263F" font-size="12" opacity=".7">Berjalan</text>
+<g font-family="Arial,sans-serif" fill="#14263F" font-size="17" font-weight="700" text-anchor="middle"><text x="75" y="184">02:14:33</text><text x="180" y="184">142 MB</text><text x="285" y="184">1</text></g>
+<g font-family="Arial,sans-serif" fill="#14263F" font-size="11" text-anchor="middle" opacity=".7"><text x="75" y="202">Aktif</text><text x="180" y="202">Memori</text><text x="285" y="202">Restart</text></g>
+<rect x="32" y="240" width="104" height="40" rx="20" fill="#E5484D"/><text x="84" y="265" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">Berhenti</text>
+<rect x="146" y="240" width="92" height="40" rx="20" fill="#fff" fill-opacity=".35" stroke="#fff"/><text x="192" y="265" font-family="Arial,sans-serif" fill="#14263F" font-size="14" font-weight="700" text-anchor="middle">Restart</text>
+<rect x="248" y="240" width="84" height="40" rx="20" fill="#fff" fill-opacity=".35" stroke="#fff"/><text x="290" y="265" font-family="Arial,sans-serif" fill="#14263F" font-size="14" font-weight="700" text-anchor="middle">Konsol</text><rect x="16" y="322" width="328" height="150" rx="22" fill="#fff" fill-opacity=".28" stroke="#fff" stroke-opacity=".75"/>
+<text x="32" y="350" font-family="Arial,sans-serif" fill="#14263F" font-size="12" opacity=".7">Kode pairing WhatsApp</text>
+<text x="32" y="400" font-family="Courier New,monospace" font-size="38" font-weight="700" fill="#14263F">ABCD-1234</text>
+<rect x="32" y="418" width="120" height="38" rx="19" fill="#12A89F"/><text x="92" y="442" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">Salin kode</text><rect x="16" y="488" width="328" height="116" rx="22" fill="#fff" fill-opacity=".28" stroke="#fff" stroke-opacity=".75"/>
+<text x="32" y="520" font-family="Arial,sans-serif" fill="#14263F" font-size="14" font-weight="700">Monitor floating</text><rect x="288" y="504" width="42" height="24" rx="12" fill="#12A89F"/><circle cx="318" cy="516" r="9" fill="#fff"/>
+<text x="32" y="566" font-family="Arial,sans-serif" fill="#14263F" font-size="14" font-weight="700">Mulai ulang otomatis</text><rect x="288" y="550" width="42" height="24" rx="12" fill="#12A89F"/><circle cx="318" cy="562" r="9" fill="#fff"/>
+<rect x="14" y="624" width="332" height="64" rx="28" fill="#fff" fill-opacity=".3" stroke="#fff" stroke-opacity=".75"/>
+<g font-family="Arial,sans-serif" font-size="11" fill="#14263F" text-anchor="middle">
+<rect x="22" y="630" width="62" height="52" rx="22" fill="#fff" fill-opacity=".5"/>
+<text x="53" y="662">Beranda</text><text x="124" y="662">Skrip</text><text x="195" y="662">Konsol</text><text x="266" y="662">Berkas</text><text x="320" y="662">Setelan</text></g>
+</svg>

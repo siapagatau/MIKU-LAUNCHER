@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Logo Miku Bot Launcher: cincin biru bergaya animasi loading (ekor memudar). Juga dipakai sebagai ikon monokrom. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:pathData="M68.142,68.142 A20.0,20.0 0 1 1 70.383,42.528"
+        android:strokeWidth="7"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:type="sweep"
+                android:centerX="54"
+                android:centerY="54">
+                <item android:color="#2EFFFFFF" android:offset="0.125" />
+                <item android:color="#FFFFFFFF" android:offset="0.903" />
+            </gradient>
+        </aapt:attr>
+    </path>
+</vector>
